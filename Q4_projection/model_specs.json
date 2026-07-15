@@ -1,0 +1,41 @@
+{
+  "Qwen2.5-7B": {
+    "name": "Qwen2.5-7B-Instruct",
+    "num_layers": 28,
+    "hidden_size": 3584,
+    "num_attention_heads": 28,
+    "num_kv_heads": 4,
+    "intermediate_size": 18944,
+    "vocab_size": 152064,
+    "max_position_embeddings": 131072,
+    "dtype_bytes": 2,
+    "total_params_b": 7.6,
+    "note": "GQA, hidden/heads=128 head_dim"
+  },
+  "Qwen3-32B": {
+    "name": "Qwen3-32B",
+    "num_layers": 64,
+    "hidden_size": 5120,
+    "num_attention_heads": 40,
+    "num_kv_heads": 8,
+    "intermediate_size": 25600,
+    "vocab_size": 152064,
+    "max_position_embeddings": 131072,
+    "dtype_bytes": 2,
+    "total_params_b": 32.0,
+    "note": "GQA, 5120/40=128 head_dim"
+  },
+  "DeepSeek-V3": {
+    "name": "DeepSeek-V3",
+    "num_layers": 61,
+    "hidden_size": 7168,
+    "num_attention_heads": 128,
+    "num_kv_heads": 1,
+    "intermediate_size": 18432,
+    "vocab_size": 129280,
+    "max_position_embeddings": 163840,
+    "dtype_bytes": 2,
+    "total_params_b": 671,
+    "note": "MoE (expert selection); 671B total, ~37B active params. MLA attention (not standard KV cache)."
+  }
+}

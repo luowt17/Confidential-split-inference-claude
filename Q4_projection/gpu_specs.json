@@ -1,0 +1,42 @@
+{
+  "RTX3090": {
+    "name": "NVIDIA RTX 3090",
+    "fp16_tflops": 71,
+    "bf16_tflops": 71,
+    "mem_bandwidth_gbps": 936,
+    "vram_gb": 24,
+    "note": "Ampere, no bf16 tensor core doubling; 71 TFLOPS FP16 w/ FP32 accumulate"
+  },
+  "H20": {
+    "name": "NVIDIA H20",
+    "fp16_tflops": 148,
+    "bf16_tflops": 148,
+    "mem_bandwidth_gbps": 4000,
+    "vram_gb": 96,
+    "note": "Hopper, memory-heavy but compute-limited variant for China market"
+  },
+  "H100": {
+    "name": "NVIDIA H100 SXM",
+    "fp16_tflops": 989,
+    "bf16_tflops": 989,
+    "mem_bandwidth_gbps": 3350,
+    "vram_gb": 80,
+    "note": "Hopper flagship, with sparsity 2x"
+  },
+  "A100": {
+    "name": "NVIDIA A100 80GB",
+    "fp16_tflops": 312,
+    "bf16_tflops": 312,
+    "mem_bandwidth_gbps": 2039,
+    "vram_gb": 80,
+    "note": "Ampere datacenter"
+  },
+  "910B": {
+    "name": "Huawei Ascend 910B",
+    "fp16_tflops": 400,
+    "bf16_tflops": 400,
+    "mem_bandwidth_gbps": 800,
+    "vram_gb": 64,
+    "note": "Ascend NPU, FP16 ~400 TFLOPS"
+  }
+}

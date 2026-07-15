@@ -1,0 +1,24 @@
+[
+  {
+    "name": "sequential (no optimization)",
+    "num_requests": 8,
+    "total_tokens": 351,
+    "total_time_s": 21.511353254318237,
+    "avg_ttft_ms": 92.85527467727661,
+    "avg_tpot_ms": 60.86081524569213,
+    "throughput_tokens_per_sec": 16.316965085845517,
+    "cloud_gpu_util_estimate": 91.7845333161982,
+    "network_overhead_pct": 8.215466683801795
+  },
+  {
+    "name": "concurrent (pipeline, concurrency=4)",
+    "num_requests": 8,
+    "total_tokens": 351,
+    "total_time_s": 12.411506652832031,
+    "avg_ttft_ms": 195.35744190216064,
+    "avg_tpot_ms": 132.88436128013402,
+    "throughput_tokens_per_sec": 28.28020882701695,
+    "cloud_gpu_util_estimate": 99.05933249935643,
+    "network_overhead_pct": 0.9406675006435636
+  }
+]

@@ -1,0 +1,20 @@
+# 拆分推理核心依赖
+torch==2.5.1
+transformers>=4.45.0
+accelerate>=0.34.0
+
+# 服务化
+fastapi>=0.115.0
+uvicorn>=0.30.0
+httpx>=0.27.0
+msgpack>=1.0.0
+
+# 数据与评测
+datasets>=3.0.0
+numpy>=1.26.0
+
+# 可视化
+matplotlib>=3.8.0
+
+# 可选：vLLM baseline 对比（自带 torch 2.5.1）
+# vllm==0.6.6
